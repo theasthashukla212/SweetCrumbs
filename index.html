@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Crumbs Bakery</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Sweet Crumbs</h1>
+
+    <nav>
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Freshly Baked Happiness</h2>
+      <p>Delicious breads, cakes, and pastries made with love every day.</p>
+      <a href="#products" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <h2>Our Specialties</h2>
+    <div class="product-grid">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1608198093002-de5f1c45c6c4" alt="Bread">
+        <div class="card-body">
+          <h3>Artisan Bread</h3>
+          <p>Crunchy outside, soft inside.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601979031925-424e53b6caaa" alt="Cake">
+        <div class="card-body">
+          <h3>Chocolate Cake</h3>
+          <p>Rich, moist, and irresistible.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1541783245831-57d6fb0926d3" alt="Pastry">
+        <div class="card-body">
+          <h3>French Pastries</h3>
+          <p>Flaky perfection in every bite.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        Sweet Crumbs Bakery has been serving freshly baked goods made from premium
+        ingredients. Our passion is to spread joy through every bite.
+      </p>
+    </div>
+
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38" alt="Bakery">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message"></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+
+    <p id="successMsg"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Sweet Crumbs Bakery | Made with ❤️</p>
+  </footer>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
